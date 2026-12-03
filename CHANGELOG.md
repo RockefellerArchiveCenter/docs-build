@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.1.3](https://github.com/RockefellerArchiveCenter/docs-build/compare/v1.1.2...v1.1.3) (2026-12-03)
+
+
+### Bug Fixes
+
+* update reading room hours in footer ([74ce6bc](https://github.com/RockefellerArchiveCenter/docs-build/commit/74ce6bc33f62b03104116cb11d17ebcb58c32ccf))
+* update reading room hours in footer ([6064553](https://github.com/RockefellerArchiveCenter/docs-build/commit/606455306d09c25576f42f4af3370b2a94a95fdf))
+
 ## [1.1.2](https://github.com/RockefellerArchiveCenter/docs-build/compare/v1.1.1...v1.1.2) (2026-11-19)
 
 
