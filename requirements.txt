@@ -1,6 +1,6 @@
-boto3==1.43.123
+boto3==1.44.15
     # via -r requirements.in
-botocore==1.43.123
+botocore==1.44.15
     # via
     #   boto3
     #   s3transfer
@@ -10,7 +10,7 @@ jmespath==1.1.0
     #   botocore
 python-dateutil==2.9.0.post0
     # via botocore
-pyyaml==6.0.3
+pyyaml==6.0.4
     # via -r requirements.in
 s3transfer==0.19.3
     # via boto3
