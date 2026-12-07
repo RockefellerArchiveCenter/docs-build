@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.1.4](https://github.com/RockefellerArchiveCenter/docs-build/compare/v1.1.3...v1.1.4) (2026-12-07)
+
+
+### Bug Fixes
+
+* update workflows ([7286093](https://github.com/RockefellerArchiveCenter/docs-build/commit/72860931d482b389d42aff71ec155b3767a46c15))
+* update workflows ([7286093](https://github.com/RockefellerArchiveCenter/docs-build/commit/72860931d482b389d42aff71ec155b3767a46c15))
+* update workflows ([25df126](https://github.com/RockefellerArchiveCenter/docs-build/commit/25df126b5078aae17b7db1cd2a7e35b4ac3c791f))
+
 ## [1.1.3](https://github.com/RockefellerArchiveCenter/docs-build/compare/v1.1.2...v1.1.3) (2026-12-03)
 
 
