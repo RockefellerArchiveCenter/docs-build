@@ -70,8 +70,3 @@ jobs:
         run: aws lambda update-function-code
           --function-name arn:aws:lambda:$AWS_REGION:${{ secrets.AWS_ACCOUNT_ID }}:function:$LAMBDA_NAME
           --image-uri ${{ secrets.AWS_ACCOUNT_ID }}.dkr.ecr.${{ secrets.AWS_REGION }}.amazonaws.com/${{ env.APP_NAME }}:prod
-
-      - name: Wait for Lambda update
-        if: github.event_name == 'release' || github.ref == 'refs/heads/base'
-        run: aws lambda wait function-updated
-          --function-name arn:aws:lambda:$AWS_REGION:${{ secrets.AWS_ACCOUNT_ID }}:function:$LAMBDA_NAME
