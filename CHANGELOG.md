@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.1.6](https://github.com/RockefellerArchiveCenter/docs-build/compare/v1.1.5...v1.1.6) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** Scheduled dependency updates ([53bd68b](https://github.com/RockefellerArchiveCenter/docs-build/commit/53bd68b930b134ada55f1f7f762bcedbeb90c24b))
+* **deps:** Scheduled dependency updates ([53bd68b](https://github.com/RockefellerArchiveCenter/docs-build/commit/53bd68b930b134ada55f1f7f762bcedbeb90c24b))
+* **deps:** Scheduled dependency updates ([2367a5c](https://github.com/RockefellerArchiveCenter/docs-build/commit/2367a5c6cb36149a3edb65a92652fc36d2741ae9))
+* **deps:** Scheduled dependency updates ([2367a5c](https://github.com/RockefellerArchiveCenter/docs-build/commit/2367a5c6cb36149a3edb65a92652fc36d2741ae9))
+
 ## [1.1.5](https://github.com/RockefellerArchiveCenter/docs-build/compare/v1.1.4...v1.1.5) (2026-12-07)
 
 
