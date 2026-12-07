@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.1.5](https://github.com/RockefellerArchiveCenter/docs-build/compare/v1.1.4...v1.1.5) (2026-12-07)
+
+
+### Bug Fixes
+
+* remove wait from deploy ([078370e](https://github.com/RockefellerArchiveCenter/docs-build/commit/078370e32762001b1f544420137b7ad47924823d))
+* remove wait from deploy ([078370e](https://github.com/RockefellerArchiveCenter/docs-build/commit/078370e32762001b1f544420137b7ad47924823d))
+* remove wait from deploy ([f914d5c](https://github.com/RockefellerArchiveCenter/docs-build/commit/f914d5c452fe5d69ac3968e802b98890b3b53498))
+* remove wait from deploy ([f914d5c](https://github.com/RockefellerArchiveCenter/docs-build/commit/f914d5c452fe5d69ac3968e802b98890b3b53498))
+* remove wait from deploy ([bf45ce0](https://github.com/RockefellerArchiveCenter/docs-build/commit/bf45ce07801f54b6283da072bdb1544599ea45b4))
+
 ## [1.1.4](https://github.com/RockefellerArchiveCenter/docs-build/compare/v1.1.3...v1.1.4) (2026-12-07)
 
 
