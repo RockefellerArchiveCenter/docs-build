@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.1.7](https://github.com/RockefellerArchiveCenter/docs-build/compare/v1.1.6...v1.1.7) (2026-12-10)
+
+
+### Bug Fixes
+
+* remove systems info sheets ([f03a855](https://github.com/RockefellerArchiveCenter/docs-build/commit/f03a855a681af260a4542210fb58cb7d1bba923e))
+* Remove systems info sheets ([e1b7b83](https://github.com/RockefellerArchiveCenter/docs-build/commit/e1b7b83d45716df4b23914ab6fd4c156182d5bf6))
+
 ## [1.1.6](https://github.com/RockefellerArchiveCenter/docs-build/compare/v1.1.5...v1.1.6) (2026-12-07)
 
 
